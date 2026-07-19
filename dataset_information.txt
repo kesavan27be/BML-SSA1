@@ -1,0 +1,17 @@
+DIABETIC RETINOPATHY DATASET ANALYSIS
+============================================================
+
+Shape : (35126, 2)
+
+Columns
+['image', 'level']
+
+Data Types
+image      str
+level    int64
+dtype: object
+
+Missing Values
+image    0
+level    0
+dtype: int64

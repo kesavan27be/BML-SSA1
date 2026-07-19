@@ -1,0 +1,3 @@
+Column,Data Type
+image,str
+level,int64
